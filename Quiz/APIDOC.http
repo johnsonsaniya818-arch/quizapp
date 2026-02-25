@@ -1,0 +1,89 @@
+###
+POST  http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+    "username":"react",
+    "password":"Password@123",
+    "phone":6589421569
+}
+
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+{
+    "username":"react",
+    "password":"Password@123"
+}
+
+###
+POST http://127.0.0.1:8000/language/
+Content-Type: application/json
+Authorization: Token 64f645aa2b842b50b14afb52afc5e3819c66b8f9
+
+{
+    "name":"SQL"
+}
+
+###
+GET http://127.0.0.1:8000/lan/
+Accept: application/json
+Authorization: Token bd2e8d2ab581ce186a46029d9863ff5192bafe9d
+
+###
+GET http://127.0.0.1:8000/lan/1/
+Accept: application/json
+Authorization: Token bd2e8d2ab581ce186a46029d9863ff5192bafe9d
+
+###
+DELETE  http://127.0.0.1:8000/deletelan/1/
+Content-Type: application/json
+Authorization: Token 64f645aa2b842b50b14afb52afc5e3819c66b8f9
+
+###
+POST http://127.0.0.1:8000/quiz/2/add-lan/
+Content-Type: application/json
+Authorization: Token 64f645aa2b842b50b14afb52afc5e3819c66b8f9
+
+{
+    "title":"python object oriented questions",
+    "level":"easy"
+}
+
+###
+GET http://127.0.0.1:8000/quiz/
+Accept: application/json
+Authorization: Token bd2e8d2ab581ce186a46029d9863ff5192bafe9d
+
+###
+DELETE  http://127.0.0.1:8000/removeq/1/
+Content-Type: application/json
+Authorization: Token 64f645aa2b842b50b14afb52afc5e3819c66b8f9
+
+###
+POST http://127.0.0.1:8000/question/2/add-quiz/
+Content-Type: application/json
+Authorization: Token 64f645aa2b842b50b14afb52afc5e3819c66b8f9
+
+{
+    "query":"what is int means in python"
+    
+}
+
+###
+GET http://127.0.0.1:8000/question/
+Accept: application/json
+Authorization: Token bd2e8d2ab581ce186a46029d9863ff5192bafe9d
+
+###
+POST http://127.0.0.1:8000/question/1/add-choice/
+Content-Type: application/json
+Authorization: Token 64f645aa2b842b50b14afb52afc5e3819c66b8f9
+
+{
+    "choice":"float",
+    "is_correct":"True"
+    
+}
+
